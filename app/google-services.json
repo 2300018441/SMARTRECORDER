@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "794802130798",
+    "project_id": "smartrecorder-e0407",
+    "storage_bucket": "smartrecorder-e0407.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:794802130798:android:094275916686a3f1ffbb7f",
+        "android_client_info": {
+          "package_name": "com.hafidz.smartrecorder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1pz_2y6t23nYqnkLaQ3KHwt-Mw48tyO4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
